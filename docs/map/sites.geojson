@@ -191,11 +191,11 @@
       "properties": {
         "name": "Limehouse",
         "location": "East London, England",
-        "year": 1786,
-        "date": "Observed in 1786 · Published in 1794",
+        "year": 1783,
+        "date": "Rot by June 1783 · Fungal growth in autumn 1786",
         "category": "Building",
-        "account": "Robert Batson built a closet beside a damp parlour wall in 1783. After ten weeks shut in 1786, it held white growth and a fine powder the colour of brick dust.",
-        "assessment": "The powder is suggestive of dry rot spores. Batson also reported yellow fungi. His address locates the account to a district.",
+        "account": "Robert Batson built a closet against a damp wall to stop recurring rot in his parlour. In 1786 he reopened the closet after ten weeks and found white growth and fine powder the colour of brick dust.",
+        "assessment": "The powder suggests dry rot spores. Batson also saw yellow fungi. On 15 May 1794 a Society of Arts committee inspected the closet and found no visible rot. The marker follows Batson’s district address.",
         "citation": "Batson, Transactions of the Society of Arts, p. 264",
         "url": "https://archive.org/details/jstor-41315617/page/n14/mode/1up",
         "related": "Letter and committee visit, p. 267",
@@ -211,10 +211,34 @@
     },
     {
       "type": "Feature",
+      "id": "keate",
+      "properties": {
+        "name": "Keate’s house",
+        "location": "9 Charlotte Street, Bloomsbury, London · Later 4 Bloomsbury Street",
+        "year": 1785,
+        "date": "Court reports · 13 and 16 December 1785",
+        "category": "Building",
+        "account": "George Keate sued the Adam brothers over damage from “the common and dry rot” in his house. Sir Joseph Banks gave evidence about the causes of decay. The arbitrators found no cause of action.",
+        "assessment": "The reports establish that Londoners distinguished two kinds of rot by 1785. They give no species identification or exact date of onset.",
+        "citation": "The Times, court reports and references",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/dry-rot-phil-trans-report.md#L285-L304",
+        "related": "Sir John Soane’s Museum, house and address",
+        "link": "https://collections.soane.org/SCHEME1187"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1275,
+          51.5173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "berlin",
       "properties": {
         "name": "Berlin",
-        "location": "Regional flora, Germany",
+        "location": "Kingdom of Prussia · Present-day Germany",
         "year": 1787,
         "date": "Published in 1787",
         "category": "Flora",
@@ -382,6 +406,54 @@
         "coordinates": [
           12.22,
           55.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adelphi",
+      "properties": {
+        "name": "Adelphi",
+        "location": "Society of Arts, John Adam Street, London",
+        "year": 1807,
+        "date": "Reported in 1807 · Outbreak undated",
+        "category": "Building",
+        "account": "James Randall heard that rot had attacked the Society’s own house “not long since”. A member at the time told him that Dr Higgins had treated the affected timbers successfully.",
+        "assessment": "Randall could find no minute in the Society’s Annual Register. This second-hand account cannot date the attack to the 1780s. The Society also inspected a separate house in Limehouse.",
+        "citation": "Randall, 1807, transcription",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/dryrot_sources/olmocr_results/randall_1807_dry_rot_buildings.md#L141-L147",
+        "related": "RSA Archive, history of the house",
+        "link": "https://www.thersa.org/rsa-journal/250-years-of-rsa-house-rsa-archive/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.12265,
+          51.50945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rostock",
+      "properties": {
+        "name": "Near Rostock",
+        "location": "“Alten Catrin”, Mecklenburg · Present-day Germany",
+        "year": 1809,
+        "date": "Recounted in 1809 · Outbreak undated",
+        "category": "Building",
+        "account": "Siemssen quotes Dr Detharding on a parsonage near Rostock. Within a year of repairs, fungus had spread across wood, masonry and stone. The new Swedish softwood floorboards lifted and became dangerously weak.",
+        "assessment": "The account describes destructive house fungus. The species remains uncertain. The marker indicates the Rostock area because the exact location of the parsonage is unresolved.",
+        "citation": "Dobrowolska and Niemz, 2015, pp. 19–20",
+        "url": "https://bibliotekanauki.pl/articles/7908.pdf#page=2",
+        "related": "Parallel text with a 1793 reference, p. 45",
+        "link": "https://journals.indexcopernicus.com/api/file/viewByFileId/351637#page=3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1,
+          54.08
         ]
       }
     },

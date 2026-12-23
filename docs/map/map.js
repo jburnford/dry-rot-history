@@ -3,9 +3,9 @@ const atlas = $('atlas');
 const keys = {Building:'Buildings',Ship:'Ships',Mine:'Mines',Flora:'Regional floras'};
 const enabled = new Set(Object.keys(keys));
 // Preferred label offsets in map units, with a separate scale for the Thames inset.
-const london = {sunbury:[-35,-60],wimbledon:[18,-3],kensington:[-25,-24],
-  mayfair:[-5,-51],limehouse:[-63,-34],woolwich:[-8,38]};
-const offsets = {mardnas:[19,2],petersburg:[-10,30],zealand:[-14,18],plymouth:[17,5],
+const london = {sunbury:[-49,-38],wimbledon:[18,-3],kensington:[-25,-24],
+  mayfair:[-35,-47],keate:[-15,-44],limehouse:[-54,-27],adelphi:[-4,28],woolwich:[-8,38]};
+const offsets = {rostock:[18,-6],mardnas:[19,2],petersburg:[-10,30],zealand:[-14,18],plymouth:[17,5],
   suhl:[23,40],gotha:[-30,0],harz:[-28,-25],halle:[32,-13],berlin:[17,-10],
   freiberg:[20,10],schemnitz:[18,3],carinthia:[24,-10],idrija:[14,17]};
 const names = {Building:'Building', Ship:'Ship', Mine:'Mine timber', Flora:'Regional flora'};
@@ -35,17 +35,20 @@ function bind(node,fn){
 }
 function marker(r){
   const [x,y]=r.xy, [dx,dy]=(london[r.id]||offsets[r.id]||[16,0]);
-  const right=dx>=0||r.id==="limehouse"||r.id==="sunbury";
+  const abovePoint=["sunbury","limehouse","keate"].includes(r.id);
+  const right=dx>=0||abovePoint;
   const g=el('g',{class:r.category,role:'button',tabindex:0,transform:'translate('+x+' '+y+')',
     'aria-label':r.name+', '+r.date,'data-id':r.id});
   const label=el('text',{class:'label','text-anchor':right?'start':'end',x:dx,y:dy+5},r.name+'  ');
+  if(r.id in london)label.style.fontSize='15px';
+  const closePair=r.id==='keate'||r.id==='adelphi';
   label.append(el('tspan',{class:'date',dx:3},date(r)));
-  if(Math.hypot(dx,dy)>23)g.append(el('path',{class:'leader',d:'M0 0 L'+(r.id==="limehouse"||r.id==="sunbury"?0:dx+(right?-4:4))+' '+dy}));
-  g.append(el('circle',{r:13,class:'halo'}));
+  if(Math.hypot(dx,dy)>23)g.append(el('path',{class:'leader',d:'M0 0 L'+(abovePoint?0:dx+(right?-4:4))+' '+dy}));
+  g.append(el('circle',{r:closePair?7:13,class:'halo'}));
   const dot=['Mine','Ship'].includes(r.category)
     ? el('rect',{x:-6.5,y:-6.5,width:13,height:13,transform:r.category==='Mine'?'rotate(45)':'',class:'marker'})
-    : el('circle',{r:7,class:'marker'});
-  g.append(dot,el('circle',{r:10,fill:'transparent'}),label);
+    : el('circle',{r:closePair?4:7,class:'marker'});
+  g.append(dot,el('circle',{r:closePair?5:10,fill:'transparent'}),label);
   $('places').append(g);
   const box=label.getBBox();
   g.insertBefore(el('rect',{x:box.x-2,y:box.y-3,width:box.width+4,height:box.height+6,fill:'transparent'}),label);
