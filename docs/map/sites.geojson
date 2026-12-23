@@ -1,0 +1,435 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "wimbledon",
+      "properties": {
+        "name": "Wimbledon",
+        "location": "London area, England",
+        "year": 1724,
+        "date": "Published in 1724",
+        "category": "Building",
+        "account": "The third edition of Ray’s Synopsis credits Jac. Sherard with finding a fungus beneath cellar beams in “Wimbleton”. The accompanying engraving shows a comb-like surface.",
+        "assessment": "The separate teeth and blue edges make identification as Serpula lacrymans uncertain. The cellar’s address is unknown.",
+        "citation": "Ray, Synopsis, p. 25, no. 26",
+        "url": "https://archive.org/details/bim_eighteenth-century_synopsis-methodica-stir_ray-john-f-r-s_1724/page/n40/mode/1up",
+        "related": "Plate I, figure 5",
+        "link": "https://archive.org/details/bim_eighteenth-century_synopsis-methodica-stir_ray-john-f-r-s_1724/page/n44/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.214,
+          51.426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mardnas",
+      "properties": {
+        "name": "Mårdnäs",
+        "location": "Hälsingland, Sweden",
+        "year": 1749,
+        "date": "Inspected in 1749 · Published in 1756",
+        "category": "Building",
+        "account": "Carl Knutberg saw timbers split along and across the grain. Growth climbed about 1.2 metres behind wallpaper. The undersides of the floorboards looked as if covered with Spanish snuff.",
+        "assessment": "A probable case of Serpula lacrymans, though the coating was never identified as spores. The floors had already failed in 1740. The marker locates the estate area.",
+        "citation": "Knutberg, 1756, Swedish transcription",
+        "url": "https://www.optihus.se/rota-mogel-carl-knutberg",
+        "related": "Andersson’s alternative readings",
+        "link": "https://www.optihus.se/trollsmor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.65,
+          61.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kensington",
+      "properties": {
+        "name": "Kensington",
+        "location": "Kensington Palace, London",
+        "year": 1749,
+        "date": "Letter of 17 August 1749",
+        "category": "Building",
+        "account": "Horace Walpole recalled mushrooms repeatedly appearing through the floor of an apartment at Kensington Palace during Lady Suffolk’s earlier occupancy.",
+        "assessment": "The date belongs to the letter. Walpole’s wording identifies neither the fungus nor the extent of timber damage.",
+        "citation": "Walpole to Mann, letter 11",
+        "url": "https://www.gutenberg.org/cache/epub/4610/pg4610-images.html#id00498"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.188,
+          51.505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "suhl",
+      "properties": {
+        "name": "Suhl",
+        "location": "Thuringia, Germany",
+        "year": 1760,
+        "date": "Reported in September 1760",
+        "category": "Building",
+        "account": "Glaser described fungal growth in houses rebuilt after the Suhl fire of 1753. The new buildings had stood four or five years before the problem appeared.",
+        "assessment": "Moist growth and hollow-sounding timber suggest decay. The text gives no secure year of onset or diagnostic description of the species.",
+        "citation": "Glaser, Hannoverische Beyträge, cols. 1139–40",
+        "url": "https://ds.ub.uni-bielefeld.de/viewer/api/v1/records/2091680_002/files/images/00000572.tif/full/1200,/0/default.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.693,
+          50.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "idrija",
+      "properties": {
+        "name": "Idrija",
+        "location": "Mercury mines, Slovenia",
+        "year": 1772,
+        "date": "Published in 1772",
+        "category": "Mine",
+        "account": "Scopoli recorded cotton-like growth on decaying timber in the Idrija mines under the name Byssus subterranea.",
+        "assessment": "The timber provides evidence for underground decay. The description does not establish the species. An adjacent entry about casks is separate.",
+        "citation": "Scopoli, Flora Carniolica, II, p. 411, no. 1451",
+        "url": "https://archive.org/details/ioannisantoniisc21772scop/page/n492/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.02,
+          46.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "schemnitz",
+      "properties": {
+        "name": "Banská Štiavnica",
+        "location": "Schemnitz mining district, Slovakia",
+        "year": 1772,
+        "date": "Published in 1772",
+        "category": "Mine",
+        "account": "Scopoli described and illustrated several fungi in the Schemnitz mining district. His descriptions include a white corky growth and a soft orange form with fine wrinkles.",
+        "assessment": "The marker represents the mining district. The different forms cannot all be assigned to a single modern species.",
+        "citation": "Scopoli, Plantae subterraneae, p. 96",
+        "url": "https://archive.org/details/dissertationesad1772scop/page/n104/mode/1up",
+        "related": "Plate XVIII",
+        "link": "https://archive.org/details/dissertationesad1772scop/page/n158/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9,
+          48.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "carinthia",
+      "properties": {
+        "name": "Carinthia",
+        "location": "Regional account, Austria",
+        "year": 1781,
+        "date": "Published in 1781",
+        "category": "Flora",
+        "account": "Wulfen described Boletus lacrymans on damp boards adjoining a wall. He recorded a folded orange surface and a broad white rim bearing drops of water.",
+        "assessment": "This is the original botanical description behind the name Serpula lacrymans. The marker represents the region covered by the work. No building is specified.",
+        "citation": "Wulfen in Jacquin, II, p. 111, no. LIV",
+        "url": "https://archive.org/details/nicolaijosephija02jacq/page/n116/mode/1up",
+        "related": "Coloured plate 8, figure 2",
+        "link": "https://archive.org/details/nicolaijosephija02jacq/page/n444/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0,
+          46.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "halle",
+      "properties": {
+        "name": "Halle",
+        "location": "Regional flora, Germany",
+        "year": 1783,
+        "date": "Published in 1783",
+        "category": "Flora",
+        "account": "Leysser described growth on wooden cask supports, mine timbers, beams and floors, stressing the damage done to buildings.",
+        "assessment": "The flora covers the vicinity of Halle. Its entry gives habitats without locating a particular damaged house. The species remains uncertain.",
+        "citation": "Leysser, Flora Halensis, pp. 288–89",
+        "url": "https://archive.org/details/florahalensisexh00leys_0/page/n305/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.97,
+          51.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "limehouse",
+      "properties": {
+        "name": "Limehouse",
+        "location": "East London, England",
+        "year": 1786,
+        "date": "Observed in 1786 · Published in 1794",
+        "category": "Building",
+        "account": "Robert Batson built a closet beside a damp parlour wall in 1783. After ten weeks shut in 1786, it held white growth and a fine powder the colour of brick dust.",
+        "assessment": "The powder is suggestive of dry rot spores. Batson also reported yellow fungi. His address locates the account to a district.",
+        "citation": "Batson, Transactions of the Society of Arts, p. 264",
+        "url": "https://archive.org/details/jstor-41315617/page/n14/mode/1up",
+        "related": "Letter and committee visit, p. 267",
+        "link": "https://archive.org/details/jstor-41315617/page/n17/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.032,
+          51.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "berlin",
+      "properties": {
+        "name": "Berlin",
+        "location": "Regional flora, Germany",
+        "year": 1787,
+        "date": "Published in 1787",
+        "category": "Flora",
+        "account": "Willdenow describes growth in cellars and other confined places. A neighbouring entry mentions beams and boards.",
+        "assessment": "The entries are distinct. They document botanical descriptions in the Berlin flora and cannot locate a particular outbreak.",
+        "citation": "Willdenow, Florae Berolinensis prodromus, pp. 373–74",
+        "url": "https://archive.org/details/caroliludoviciwi00will/page/373/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "freiberg",
+      "properties": {
+        "name": "Freiberg",
+        "location": "Saxony, Germany",
+        "year": 1793,
+        "date": "Published in 1793",
+        "category": "Mine",
+        "account": "Humboldt placed Byssus septica on timber in underground shafts in his flora of the Freiberg mining district.",
+        "assessment": "A comparison with Wulfen’s dry rot fungus occurs in a different entry. It does not identify this growth on the shaft wood.",
+        "citation": "Humboldt, Florae Fribergensis specimen, p. 65",
+        "url": "https://archive.org/details/floraefribergen00humb/page/n82/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.34,
+          50.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sunbury",
+      "properties": {
+        "name": "Sunbury",
+        "location": "Sunbury Common, England",
+        "year": 1795,
+        "date": "Published in 1795",
+        "category": "Building",
+        "account": "Thomas Denman bought a neglected house on the north side of Sunbury Common. He reported renewed decay of inner doorposts and skirting after repairs.",
+        "assessment": "Denman called the condition dry rot. His description of the damage cannot identify a single fungus. The house location is approximate.",
+        "citation": "Denman, Some Observations, house account",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/dryrot_sources/olmocr_results/johnson_1795_dry_rot.md#L50-L61"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.416,
+          51.424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mayfair",
+      "properties": {
+        "name": "Mayfair",
+        "location": "Near Grosvenor Square, London",
+        "year": 1795,
+        "date": "Published in 1795",
+        "category": "Building",
+        "account": "Denman reported that repeated rot had forced the owner of a house on a street leading to Grosvenor Square to sell at a loss. He suspected overflowing pipes.",
+        "assessment": "A reported case with an approximate locality. Denman gives neither a street number nor enough fungal detail to determine the species.",
+        "citation": "Denman, Some Observations, Grosvenor Square",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/dryrot_sources/olmocr_results/johnson_1795_dry_rot.md#L80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.152,
+          51.511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "woolwich",
+      "properties": {
+        "name": "Woolwich",
+        "location": "Thames dockyard, London",
+        "year": 1798,
+        "date": "About 1798 · Recalled in 1811",
+        "category": "Ship",
+        "account": "Writing as Nauticus in 1811, an observer recalled a ship at Woolwich about thirteen years earlier. The decks gave way underfoot and orange-brown fungi hung like inverted cones.",
+        "assessment": "The date is inferred from the recollection. The observer supplies no ship name or securely identified specimen.",
+        "citation": "Nauticus, European Magazine, December 1811",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/dryrot_sources/1811.txt#L24"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.054,
+          51.493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "petersburg",
+      "properties": {
+        "name": "St Petersburg",
+        "location": "Regional flora, Russia",
+        "year": 1799,
+        "date": "Published in 1799",
+        "category": "Flora",
+        "account": "Sobolewski listed Byssus septica under house floors as well as on rotten wood in shaded forests.",
+        "assessment": "The marker represents the flora’s geographical scope. The habitat wording may repeat earlier literature. No specific building or modern species is established.",
+        "citation": "Sobolewski, Flora Petropolitana, pp. 284–85",
+        "url": "https://archive.org/details/florapetropolita00sobo/page/n300/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gotha",
+      "properties": {
+        "name": "Gotha",
+        "location": "Seeberg observatory, Germany",
+        "year": 1801,
+        "date": "Published in 1801",
+        "category": "Building",
+        "account": "Persoon reported seeing wood destroyed at the astronomer Franz Xaver von Zach’s observatory near Gotha. He cited Wulfen and compared the dried fungus to a dusting of cinnamon.",
+        "assessment": "A firsthand account linked to Wulfen’s description under the name Merulius destruens. The visit predates publication, and no specimen was re-examined.",
+        "citation": "Persoon, Synopsis methodica fungorum, pp. 496–97",
+        "url": "https://archive.org/details/synopsismethodi00pers/page/497/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.73,
+          50.934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zealand",
+      "properties": {
+        "name": "Zealand",
+        "location": "Regional flora, Denmark",
+        "year": 1803,
+        "date": "Published in 1803",
+        "category": "Flora",
+        "account": "Schumacher’s flora of northern and eastern Zealand cites Wulfen and describes weeping folds on boards and beams in damp places under the name Merulius lacrymans.",
+        "assessment": "The entry documents use of the botanical name. The point stands for the island and does not identify an individual building.",
+        "citation": "Schumacher, Enumeratio plantarum, II, p. 371",
+        "url": "https://archive.org/details/enumeratioplant2schu/page/371/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.22,
+          55.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "harz",
+      "properties": {
+        "name": "Harz mines",
+        "location": "Harz mountains, Germany",
+        "year": 1811,
+        "date": "Published in 1811",
+        "category": "Mine",
+        "account": "Hoffmann described a brown, net-like growth on partly rotten wood and beams in old mine workings. He compared it with Persoon’s Sistotrema cellare.",
+        "assessment": "The point represents the mining region. The illustration and description do not fix an observation year or settle a modern identification.",
+        "citation": "Hoffmann, Vegetabilia, p. 28",
+        "url": "https://archive.org/details/Vegetabilia-in-Hercyniae-subterraneis-collecta-iconibus-descriptionibus-et-observa-PHAIDRA_o_331697/page/n37/mode/1up",
+        "related": "Plate XVI, figure 1",
+        "link": "https://archive.org/details/Vegetabilia-in-Hercyniae-subterraneis-collecta-iconibus-descriptionibus-et-observa-PHAIDRA_o_331697/page/n74/mode/1up"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.45,
+          51.81
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "plymouth",
+      "properties": {
+        "name": "Plymouth",
+        "location": "HMS Queen Charlotte, England",
+        "year": 1812,
+        "date": "Inspected on 24–25 July 1812",
+        "category": "Ship",
+        "account": "James Sowerby examined the ship after extensive timber removal. He found several fungi and very little left of Boletus lachrymans, the species he called the best-known dry rot.",
+        "assessment": "The ship’s location is approximate. The surviving material could not show how much damage each species had caused.",
+        "citation": "Sowerby’s inspection report, manuscript pp. 7–8",
+        "url": "https://github.com/jburnford/dry-rot-history/blob/9fbfb7b14153a08c796bbc9347f8e911d696e9b2/Repts%20%26%20Correspondence%20Between%20Navy%20%26%20J.%20Sowerby%201812%20%28Book%29/Reports%20and%20correspondence%20between%20the%20honorable%20commissioners%20of%20His%20Majesty%27s%20Navy%20and%20James%20Sowerby%20F.L.S%20%26c.%201812.md#L143-L173"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.18,
+          50.37
+        ]
+      }
+    }
+  ]
+}

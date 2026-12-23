@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Early evidence of dry rot · Europe, 1724–1812</title>
+<meta name="description" content="Explore dated accounts of damaged buildings, ships and mine timber alongside European botanical records, with sources for each place.">
+<link rel="stylesheet" href="map.css">
+<script src="map.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 54 54" width="50" height="50" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+   <path d="M4 26Q2 6 24 3T51 23Q55 48 29 51T4 26Z M8 27Q5 10 25 8T46 24Q50 43 30 46T8 27Z M13 27Q10 14 25 13T42 24Q44 40 29 41T13 27Z M17 27Q16 18 26 17T37 25Q39 35 29 36T17 27Z M22 28Q20 22 27 22T32 28Q29 35 22 28Z"/>
+   <path d="m45 9-14 14 9-18M9 42l11-10-6 14" fill="currentColor" stroke-width=".5"/>
+  </svg>
+  <div><div class="kicker">Dry rot history &nbsp; / &nbsp; Europe &nbsp; 1724–1812</div><h1>Early evidence of dry rot</h1></div>
+ </div>
+ <a class="print-url" href="https://jimclifford.ca/dry-rot-history/map/">jimclifford.ca/dry-rot-history/map/</a><nav><a href="../">Knowledge graph ↗</a><a class="pdf" href="early-dry-rot.pdf">Map PDF ↓</a></nav>
+</header>
+<main>
+ <div class="toolbar">
+  <fieldset id="keys"><legend class="sr">Filter by type of evidence</legend></fieldset>
+  <label class="years">Through <output id="year" for="until">1812</output><input id="until" type="range" min="1724" max="1812" value="1812" aria-label="Include records through year"></label>
+  <button id="reset">Reset</button>
+ </div>
+ <div class="layout">
+  <div class="left">
+   <div class="map" id="frame" aria-label="Map of Europe with a London inset">
+    <svg id="atlas" viewBox="0 0 1060 760" role="group" aria-label="Select a dated place for its historical account">
+     <image width="1060" height="760" href="europe.svg"/>
+     <g id="london" tabindex="0" role="button" aria-label="Enlarge the London inset">
+      <path d="M251 455L230 413" stroke="#674e35" fill="none"/>
+      <circle cx="251" cy="455" r="10" stroke="#644f3d" stroke-width="2" fill="white"/>
+      <circle cx="251" cy="455" r="5" fill="#644f3d"/>
+      <text x="228" y="408" text-anchor="end" class="label">London ↓</text>
+      <text x="228" y="425" text-anchor="end" class="label" id="londonDates"></text>
+     </g>
+     <g id="places"></g>
+    </svg>
+    <div class="tools"><button id="plus" aria-label="Zoom in" title="Zoom in">+</button><button id="minus" aria-label="Zoom out" title="Zoom out">−</button><button id="fit" aria-label="Show Europe" title="Show Europe"><svg width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg></button></div>
+    <div class="views"><button id="detail">London inset ↗</button></div>
+   </div>
+   <div class="caption">Dates refer to observations where known, otherwise to reports or publications. Regional floras cover an area and may repeat earlier descriptions. Locations are approximate.</div>
+  </div>
+  <aside>
+   <div class="browse">
+    <span id="counter" class="kicker"></span>
+    <div><button id="prev" aria-label="Previous record">←</button><button id="next" aria-label="Next record">→</button></div>
+   </div>
+   <div id="entry" aria-live="polite">Loading the records…</div>
+   <label class="jump" for="jump">Browse by date</label>
+   <select id="jump" aria-label="Choose a place by date"></select>
+  </aside>
+ </div>
+ <footer><span>These accounts document timber decay and fungal growth. Only some suggest <i>Serpula lacrymans</i>.</span>
+ <span><span class="download"><a href="sites.geojson" download>GeoJSON ↓</a> · </span><a href="https://www.naturalearthdata.com/">Natural Earth</a> coastlines and rivers</span></footer>
+</main>
+<noscript>Enable JavaScript to select places, or use the map PDF.</noscript>
+</body>
+</html>
